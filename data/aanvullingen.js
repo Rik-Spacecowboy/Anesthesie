@@ -94,7 +94,8 @@ const AANVULLINGEN = {
     puntenIndicatie: "2026: max. 23,5 AMA PRA Category 1",
     puntenBron: "https://www.nans.org/cmeaccreditation/",
     deadlines: [
-      { soort: "early-bird", datum: "2026-12-08", bron: "https://www.nans.org/annual-meeting.html", gecontroleerd: "2026-11-16" }
+      { soort: "early-bird", datum: "2026-12-08", bron: "https://www.nans.org/annual-meeting.html", gecontroleerd: "2026-11-16" },
+      { soort: "annuleren", datum: "2026-12-21", bron: "https://www.nans.org/registration/", gecontroleerd: "2026-11-30" }
     ],
     gecontroleerd: "2026-09-25"
   },
@@ -126,6 +127,7 @@ const AANVULLINGEN = {
     deadlines: [
       { soort: "annuleren", datum: "2026-12-13", bron: "https://europeanpainfederation.eu/efic2027/", gecontroleerd: "2026-11-16" },
       { soort: "early-bird", datum: "2026-12-13", bron: "https://europeanpainfederation.eu/efic2027/", gecontroleerd: "2026-11-16" },
+      { soort: "annuleren", datum: "2027-01-10", bron: "https://europeanpainfederation.eu/efic2027/registration/", gecontroleerd: "2026-11-30" },
       { soort: "registratie", datum: "2027-03-21", bron: "https://europeanpainfederation.eu/efic2027/", gecontroleerd: "2026-11-02" }
     ],
     gecontroleerd: "2026-09-25"
@@ -231,14 +233,13 @@ const AANVULLINGEN = {
     punten: "16+ CPD (volgens organisator; accrediterende instantie niet vermeld)",
     puntenBron: "https://surgery.inovineconferences.com/",
     deadlines: [
-      { soort: "abstracts", datum: "2026-11-28", bron: "https://surgery.inovineconferences.com/", gecontroleerd: "2026-11-19" },
-      { soort: "early-bird", datum: "2026-11-29", bron: "https://surgery.inovineconferences.com/registration.php", gecontroleerd: "2026-11-19" }
+      { soort: "abstracts", datum: "2026-12-13", bron: "https://surgery.inovineconferences.com/", gecontroleerd: "2026-11-30" },
+      { soort: "early-bird", datum: "2026-12-14", bron: "https://surgery.inovineconferences.com/registration.php", gecontroleerd: "2026-11-30" }
     ],
     gecontroleerd: "2026-09-28"
   },
   "wsac-2027": {
     deadlines: [
-      { soort: "abstracts", datum: "2026-11-27", bron: "https://www.surgeryanesthesiacongress.com/important-dates", gecontroleerd: "2026-11-19" },
       { soort: "early-bird", datum: "2026-11-30", bron: "https://www.surgeryanesthesiacongress.com/important-dates", gecontroleerd: "2026-11-19" },
       { soort: "abstracts", datum: "2027-01-28", bron: "https://www.surgeryanesthesiacongress.com/important-dates", gecontroleerd: "2026-11-19" },
       { soort: "abstracts", datum: "2027-03-01", bron: "https://surgeryanesthesiacongress.com/", gecontroleerd: "2026-11-26" }
