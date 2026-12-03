@@ -240,7 +240,6 @@ const AANVULLINGEN = {
   },
   "wsac-2027": {
     deadlines: [
-      { soort: "early-bird", datum: "2026-11-30", bron: "https://www.surgeryanesthesiacongress.com/important-dates", gecontroleerd: "2026-11-19" },
       { soort: "abstracts", datum: "2027-01-28", bron: "https://www.surgeryanesthesiacongress.com/important-dates", gecontroleerd: "2026-11-19" },
       { soort: "abstracts", datum: "2027-03-01", bron: "https://surgeryanesthesiacongress.com/", gecontroleerd: "2026-11-26" }
     ],
