@@ -577,30 +577,11 @@ DESCRIPTION:Iris Scientific Group\nLet op: Commercieel georganiseerd congre
  s (Iris Scientific Group\, host van tientallen vergelijkbare "World [Vakge
  bied] Congress"-events)\, geen erkende beroepsvereniging. Op uitdrukkelijk
   verzoek toegevoegd\; handmatig bijgehouden.\nKosten: Vanaf $399 (virtueel
- )\; vanaf $699 fysiek\; meerdere tarieven\, zie bron\nLaatste dag early-bi
- rd: 2026-11-30\nLaatste dag abstracts indienen: 2027-01-28\nLaatste dag ab
- stracts indienen: 2027-03-01\nBron: https://surgeryanesthesiacongress.com/
+ )\; vanaf $699 fysiek\; meerdere tarieven\, zie bron\nLaatste dag abstract
+ s indienen: 2027-01-28\nLaatste dag abstracts indienen: 2027-03-01\nBron: 
+ https://surgeryanesthesiacongress.com/
 URL:https://surgeryanesthesiacongress.com/
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wsac-2027-early-bird@rik-spacecowboy.github.io
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Laatste dag early-bird: World Surgery and Anesthesia Congress (WSAC
-  2027)
-DESCRIPTION:World Surgery and Anesthesia Congress (WSAC 2027) (2027-03-11 t
- /m 2027-03-13\, Singapore\, Singapore)\nBron: https://www.surgeryanesthesi
- acongress.com/important-dates
-URL:https://www.surgeryanesthesiacongress.com/important-dates
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Laatste dag early-bird: World Surgery and Anesthesia Congress (
- WSAC 2027)
-TRIGGER:-P7D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wsac-2027-abstracts@rik-spacecowboy.github.io
