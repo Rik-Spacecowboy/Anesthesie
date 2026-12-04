@@ -438,7 +438,7 @@ const CONGRESSEN = [
     datumStart: "2027-04-21",
     datumEind: "2027-04-23",
     onderwerp: ["pijngeneeskunde"],
-    kosten: "€940–€1.192 (niet-lid)",
+    kosten: "€147–€1.192 (niet-lid)",
     bron: "https://europeanpainfederation.eu/efic2027/"
   },
   {
