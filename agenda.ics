@@ -208,29 +208,10 @@ SUMMARY:Winter Scientific Meeting 2027
 LOCATION:Londen\, Verenigd Koninkrijk
 DESCRIPTION:Association of Anaesthetists (GB & Ierland)\nKosten: Lid £220
  –£610 (online/fysiek\, 1–2 dagen) · niet-lid £750–£1.025\nLaatst
- e dag early-bird: 2026-12-03\nLaatste dag annuleren met terugbetaling: 202
- 6-12-15\nBron: https://anaesthetists.org/CPD-and-events/Book-an-event
+ e dag annuleren met terugbetaling: 2026-12-15\nBron: https://anaesthetists
+ .org/CPD-and-events/Book-an-event
 URL:https://anaesthetists.org/CPD-and-events/Book-an-event
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:association-of-anaesthetists-winter-scientific-meeting-2027-early-bird@
- rik-spacecowboy.github.io
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Laatste dag early-bird: Winter Scientific Meeting 2027
-DESCRIPTION:Winter Scientific Meeting 2027 (2027-01-14 t/m 2027-01-15\, Lon
- den\, Verenigd Koninkrijk)\nBron: https://anaesthetists.org/Home/Education
- -events/Winter-Scientific-Meeting/How-to-book
-URL:https://anaesthetists.org/Home/Education-events/Winter-Scientific-Meeti
- ng/How-to-book
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Laatste dag early-bird: Winter Scientific Meeting 2027
-TRIGGER:-P7D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:association-of-anaesthetists-winter-scientific-meeting-2027-annuleren@r
@@ -799,8 +780,8 @@ SUMMARY:EFIC Congress 2027 (Pain in Europe)
 LOCATION:Glasgow\, Verenigd Koninkrijk
 DESCRIPTION:EFIC (European Pain Federation)\nKosten: €147–€1.192 (nie
  t-lid)\nLaatste dag annuleren met terugbetaling: 2026-12-13\nLaatste dag e
- arly-bird: 2026-12-13\nLaatste dag annuleren met terugbetaling: 2027-01-10
- \nLaatste dag inschrijven: 2027-03-21\nBron: https://europeanpainfederatio
+ arly-bird: 2026-12-14\nLaatste dag annuleren met terugbetaling: 2027-01-10
+ \nLaatste dag inschrijven: 2027-03-22\nBron: https://europeanpainfederatio
  n.eu/efic2027/
 URL:https://europeanpainfederation.eu/efic2027/
 TRANSP:TRANSPARENT
@@ -814,8 +795,8 @@ SUMMARY:Laatste dag annuleren met terugbetaling: EFIC Congress 2027 (Pain i
  n Europe)
 DESCRIPTION:EFIC Congress 2027 (Pain in Europe) (2027-04-21 t/m 2027-04-23\
  , Glasgow\, Verenigd Koninkrijk)\nBron: https://europeanpainfederation.eu/
- efic2027/
-URL:https://europeanpainfederation.eu/efic2027/
+ efic2027/registration/
+URL:https://europeanpainfederation.eu/efic2027/registration/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -827,13 +808,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:efic-2027-early-bird@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
 SUMMARY:Laatste dag early-bird: EFIC Congress 2027 (Pain in Europe)
 DESCRIPTION:EFIC Congress 2027 (Pain in Europe) (2027-04-21 t/m 2027-04-23\
  , Glasgow\, Verenigd Koninkrijk)\nBron: https://europeanpainfederation.eu/
- efic2027/
-URL:https://europeanpainfederation.eu/efic2027/
+ efic2027/registration/
+URL:https://europeanpainfederation.eu/efic2027/registration/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -863,13 +844,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:efic-2027-registratie@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
 SUMMARY:Laatste dag inschrijven: EFIC Congress 2027 (Pain in Europe)
 DESCRIPTION:EFIC Congress 2027 (Pain in Europe) (2027-04-21 t/m 2027-04-23\
  , Glasgow\, Verenigd Koninkrijk)\nBron: https://europeanpainfederation.eu/
- efic2027/
-URL:https://europeanpainfederation.eu/efic2027/
+ efic2027/registration/
+URL:https://europeanpainfederation.eu/efic2027/registration/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
