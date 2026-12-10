@@ -93,7 +93,6 @@ const AANVULLINGEN = {
     puntenIndicatie: "2026: max. 23,5 AMA PRA Category 1",
     puntenBron: "https://www.nans.org/cmeaccreditation/",
     deadlines: [
-      { soort: "early-bird", datum: "2026-12-08", bron: "https://www.nans.org/annual-meeting.html", gecontroleerd: "2026-12-07" },
       { soort: "annuleren", datum: "2026-12-21", bron: "https://www.nans.org/registration/", gecontroleerd: "2026-12-07" }
     ],
     gecontroleerd: "2026-09-25"
