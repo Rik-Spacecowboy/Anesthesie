@@ -172,31 +172,9 @@ DTEND;VALUE=DATE:20270117
 SUMMARY:NYSORA: Update on Regional Anesthesia and Pain Management
 LOCATION:Kitzbühel\, Oostenrijk
 DESCRIPTION:NYSORA\nKosten: €1.075 (early bird\, inschrijven vóór 13 de
- c 2026) · daarna €1.175\nLaatste dag early-bird: 2026-12-12\nBron: http
- s://nysora.com/events/conferences
+ c 2026) · daarna €1.175\nBron: https://nysora.com/events/conferences
 URL:https://nysora.com/events/conferences
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nysora-kitzb-hel-2027-early-bird@rik-spacecowboy.github.io
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Laatste dag early-bird: NYSORA: Update on Regional Anesthesia and P
- ain Management
-DESCRIPTION:NYSORA: Update on Regional Anesthesia and Pain Management (2027
- -01-13 t/m 2027-01-16\, Kitzbühel\, Oostenrijk)\nBron: https://nysora.com
- /event/conferences/update-on-regional-anesthesia-and-pain-management-inclu
- ding-hands-on-scanning-practice/
-URL:https://nysora.com/event/conferences/update-on-regional-anesthesia-and-
- pain-management-including-hands-on-scanning-practice/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Laatste dag early-bird: NYSORA: Update on Regional Anesthesia a
- nd Pain Management
-TRIGGER:-P7D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:association-of-anaesthetists-winter-scientific-meeting-2027@rik-spaceco
@@ -541,10 +519,49 @@ DESCRIPTION:Iris Scientific Group\nLet op: Commercieel georganiseerd congre
  bied] Congress"-events)\, geen erkende beroepsvereniging. Op uitdrukkelijk
   verzoek toegevoegd\; handmatig bijgehouden.\nKosten: Vanaf $399 (virtueel
  )\; vanaf $699 fysiek\; meerdere tarieven\, zie bron\nLaatste dag abstract
- s indienen: 2027-01-28\nLaatste dag abstracts indienen: 2027-03-01\nBron: 
- https://surgeryanesthesiacongress.com/
+ s indienen: 2026-12-15\nLaatste dag early-bird: 2026-12-16\nLaatste dag ab
+ stracts indienen: 2027-01-28\nLaatste dag abstracts indienen: 2027-03-01\n
+ Bron: https://surgeryanesthesiacongress.com/
 URL:https://surgeryanesthesiacongress.com/
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsac-2027-abstracts@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Laatste dag abstracts indienen: World Surgery and Anesthesia Congre
+ ss (WSAC 2027)
+DESCRIPTION:World Surgery and Anesthesia Congress (WSAC 2027) (2027-03-11 t
+ /m 2027-03-13\, Singapore\, Singapore)\nBron: https://www.surgeryanesthesi
+ acongress.com/important-dates
+URL:https://www.surgeryanesthesiacongress.com/important-dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laatste dag abstracts indienen: World Surgery and Anesthesia Co
+ ngress (WSAC 2027)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wsac-2027-early-bird@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Laatste dag early-bird: World Surgery and Anesthesia Congress (WSAC
+  2027)
+DESCRIPTION:World Surgery and Anesthesia Congress (WSAC 2027) (2027-03-11 t
+ /m 2027-03-13\, Singapore\, Singapore)\nBron: https://www.surgeryanesthesi
+ acongress.com/important-dates
+URL:https://www.surgeryanesthesiacongress.com/important-dates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laatste dag early-bird: World Surgery and Anesthesia Congress (
+ WSAC 2027)
+TRIGGER:-P7D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wsac-2027-abstracts@rik-spacecowboy.github.io
@@ -677,22 +694,22 @@ DESCRIPTION:Inovine Conferences\nLet op: Commercieel georganiseerd congres
  (Inovine Conferences)\, geen erkende beroepsvereniging. Op uitdrukkelijk v
  erzoek toegevoegd\; handmatig bijgehouden.\nKosten: Nog niet gepubliceerd\
  nNascholing: 16+ CPD (volgens organisator\; accrediterende instantie niet 
- vermeld)\nLaatste dag abstracts indienen: 2026-12-13\nLaatste dag early-bi
- rd: 2026-12-14\nBron: https://surgery.inovineconferences.com/
+ vermeld)\nLaatste dag abstracts indienen: 2026-12-15\nLaatste dag early-bi
+ rd: 2026-12-16\nBron: https://surgery.inovineconferences.com/
 URL:https://surgery.inovineconferences.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icsa-2027-abstracts@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:Laatste dag abstracts indienen: 2nd International Conference on Sur
  gery and Anesthesia
 DESCRIPTION:2nd International Conference on Surgery and Anesthesia (2027-04
  -09 t/m 2027-04-10\, Zürich\, Zwitserland)\nBron: https://surgery.inovine
- conferences.com/
-URL:https://surgery.inovineconferences.com/
+ conferences.com/registration.php
+URL:https://surgery.inovineconferences.com/registration.php
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -704,8 +721,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:icsa-2027-early-bird@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
 SUMMARY:Laatste dag early-bird: 2nd International Conference on Surgery and
   Anesthesia
 DESCRIPTION:2nd International Conference on Surgery and Anesthesia (2027-04
@@ -761,31 +778,11 @@ DTEND;VALUE=DATE:20270424
 SUMMARY:EFIC Congress 2027 (Pain in Europe)
 LOCATION:Glasgow\, Verenigd Koninkrijk
 DESCRIPTION:EFIC (European Pain Federation)\nKosten: €147–€1.192 (nie
- t-lid)\nLaatste dag annuleren met terugbetaling: 2026-12-13\nLaatste dag e
- arly-bird: 2026-12-14\nLaatste dag annuleren met terugbetaling: 2027-01-10
- \nLaatste dag inschrijven: 2027-03-22\nBron: https://europeanpainfederatio
- n.eu/efic2027/
+ t-lid)\nLaatste dag early-bird: 2026-12-14\nLaatste dag annuleren met teru
+ gbetaling: 2027-01-10\nLaatste dag inschrijven: 2027-03-22\nBron: https://
+ europeanpainfederation.eu/efic2027/
 URL:https://europeanpainfederation.eu/efic2027/
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:efic-2027-annuleren@rik-spacecowboy.github.io
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Laatste dag annuleren met terugbetaling: EFIC Congress 2027 (Pain i
- n Europe)
-DESCRIPTION:EFIC Congress 2027 (Pain in Europe) (2027-04-21 t/m 2027-04-23\
- , Glasgow\, Verenigd Koninkrijk)\nBron: https://europeanpainfederation.eu/
- efic2027/registration/
-URL:https://europeanpainfederation.eu/efic2027/registration/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Laatste dag annuleren met terugbetaling: EFIC Congress 2027 (Pa
- in in Europe)
-TRIGGER:-P7D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:efic-2027-early-bird@rik-spacecowboy.github.io
@@ -967,27 +964,10 @@ DTEND;VALUE=DATE:20270601
 SUMMARY:Euroanaesthesia 2027
 LOCATION:Kopenhagen\, Denemarken
 DESCRIPTION:ESAIC (European Society of Anaesthesiology and Intensive Care)\
- nKosten: Nog niet gepubliceerd\nLaatste dag abstracts indienen: 2026-12-10
- \nLaatste dag early-bird: 2027-02-17\nLaatste dag inschrijven: 2027-05-26\
- nBron: https://euroanaesthesia.org/2027/
+ nKosten: Nog niet gepubliceerd\nLaatste dag early-bird: 2027-02-17\nLaatst
+ e dag inschrijven: 2027-05-26\nBron: https://euroanaesthesia.org/2027/
 URL:https://euroanaesthesia.org/2027/
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:euroanaesthesia-2027-abstracts@rik-spacecowboy.github.io
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Laatste dag abstracts indienen: Euroanaesthesia 2027
-DESCRIPTION:Euroanaesthesia 2027 (2027-05-29 t/m 2027-05-31\, Kopenhagen\, 
- Denemarken)\nBron: https://euroanaesthesia.org/2027/abstracts/
-URL:https://euroanaesthesia.org/2027/abstracts/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Laatste dag abstracts indienen: Euroanaesthesia 2027
-TRIGGER:-P7D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:euroanaesthesia-2027-early-bird@rik-spacecowboy.github.io
