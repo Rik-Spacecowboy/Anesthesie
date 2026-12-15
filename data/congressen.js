@@ -130,18 +130,6 @@ const CONGRESSEN = [
     bron: "https://esraeurope.org/meetings/?meeting_type=esra-events"
   },
   {
-    id: "esra-instructor-course-2026",
-    naam: "7th ESRA Instructor Course",
-    organisatie: "ESRA (European Society of Regional Anaesthesia and Pain Therapy)",
-    land: "België",
-    stad: "Antwerpen",
-    datumStart: "2026-12-11",
-    datumEind: "2026-12-12",
-    onderwerp: ["regionale anesthesie", "pijngeneeskunde"],
-    kosten: "Nog niet gepubliceerd",
-    bron: "https://esraeurope.org/meetings/?meeting_type=esra-events"
-  },
-  {
     id: "pga-80-2026",
     naam: "80th PostGraduate Assembly in Anesthesiology (PGA)",
     organisatie: "NYSSA (New York State Society of Anesthesiologists)",
@@ -156,16 +144,16 @@ const CONGRESSEN = [
     letOpType: "data"
   },
   {
-    id: "nysora-kitzb-hel-2027",
-    naam: "NYSORA: Update on Regional Anesthesia and Pain Management",
-    organisatie: "NYSORA",
-    land: "Oostenrijk",
-    stad: "Kitzbühel",
-    datumStart: "2027-01-13",
-    datumEind: "2027-01-16",
+    id: "esra-instructor-course-2026",
+    naam: "7th ESRA Instructor Course",
+    organisatie: "ESRA (European Society of Regional Anaesthesia and Pain Therapy)",
+    land: "België",
+    stad: "Antwerpen",
+    datumStart: "2026-12-11",
+    datumEind: "2026-12-12",
     onderwerp: ["regionale anesthesie", "pijngeneeskunde"],
     kosten: "Nog niet gepubliceerd",
-    bron: "https://nysora.com/events/conferences"
+    bron: "https://esraeurope.org/meetings/?meeting_type=esra-events"
   },
   {
     id: "association-of-anaesthetists-winter-scientific-meeting-2027",
@@ -246,18 +234,6 @@ const CONGRESSEN = [
     letOpType: "data"
   },
   {
-    id: "nysora-val-d-isere-2027",
-    naam: "NYSORA: Anesthesia Review Conference",
-    organisatie: "NYSORA",
-    land: "Frankrijk",
-    stad: "Val d'Isère",
-    datumStart: "2027-02-08",
-    datumEind: "2027-02-11",
-    onderwerp: ["regionale anesthesie", "pijngeneeskunde"],
-    kosten: "Nog niet gepubliceerd",
-    bron: "https://nysora.com/events/conferences"
-  },
-  {
     id: "nwas-new-horizons-cruise-2027",
     naam: "New Horizons in Anesthesia (cruise)",
     organisatie: "NWAS (Northwest Anesthesia Seminars)",
@@ -322,18 +298,6 @@ const CONGRESSEN = [
     onderwerp: ["regionale anesthesie", "pijngeneeskunde"],
     kosten: "Nog niet gepubliceerd",
     bron: "https://esraeurope.org/meetings/?meeting_type=esra-events"
-  },
-  {
-    id: "nysora-leuven-2027",
-    naam: "NYSORA: Masterclass: Ultrasound-Guided Joint Interventions & Denervation",
-    organisatie: "NYSORA",
-    land: "België",
-    stad: "Leuven",
-    datumStart: "2027-02-27",
-    datumEind: "2027-02-27",
-    onderwerp: ["regionale anesthesie", "pijngeneeskunde"],
-    kosten: "Nog niet gepubliceerd",
-    bron: "https://nysora.com/events/conferences"
   },
   {
     id: "spa-aap-2027",
@@ -416,18 +380,6 @@ const CONGRESSEN = [
     bron: "https://surgery.inovineconferences.com/",
     letOp: "Commercieel georganiseerd congres (Inovine Conferences), geen erkende beroepsvereniging. Op uitdrukkelijk verzoek toegevoegd; handmatig bijgehouden.",
     letOpType: "commercieel"
-  },
-  {
-    id: "nysora-milan-2027",
-    naam: "NYSORA: Regional Anesthesia Updates and Techniques Demonstration",
-    organisatie: "NYSORA",
-    land: "Italië",
-    stad: "Milaan",
-    datumStart: "2027-04-17",
-    datumEind: "2027-04-17",
-    onderwerp: ["regionale anesthesie", "pijngeneeskunde"],
-    kosten: "Nog niet gepubliceerd",
-    bron: "https://nysora.com/events/conferences"
   },
   {
     id: "efic-2027",
