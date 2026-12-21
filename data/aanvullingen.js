@@ -87,7 +87,7 @@ const AANVULLINGEN = {
     puntenIndicatie: "2026: max. 23,5 AMA PRA Category 1",
     puntenBron: "https://www.nans.org/cmeaccreditation/",
     deadlines: [
-      { soort: "annuleren", datum: "2026-12-21", bron: "https://www.nans.org/registration/", gecontroleerd: "2026-12-17" }
+      { soort: "annuleren", datum: "2026-12-21", bron: "https://www.nans.org/registration/", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-09-25"
   },
@@ -95,7 +95,7 @@ const AANVULLINGEN = {
     kosten: "€1.075 (early bird, inschrijven vóór 8 jan 2027) · daarna €1.175",
     kostenBron: "https://nysora.com/event/conferences/anesthesia-review-conference-valdisere-2027/",
     deadlines: [
-      { soort: "early-bird", datum: "2027-01-07", bron: "https://nysora.com/event/conferences/anesthesia-review-conference-valdisere-2027/", gecontroleerd: "2026-12-17" }
+      { soort: "early-bird", datum: "2027-01-07", bron: "https://nysora.com/event/conferences/anesthesia-review-conference-valdisere-2027/", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-09-25"
   },
@@ -108,9 +108,9 @@ const AANVULLINGEN = {
     puntenIndicatie: "2025: 24,5 CME",
     puntenBron: "https://painconnect.org/about-painconnect/",
     deadlines: [
-      { soort: "early-bird", datum: "2027-01-04", bron: "https://painconnect.org/registration/", gecontroleerd: "2026-12-17" },
-      { soort: "abstracts", datum: "2027-01-04", bron: "https://painconnect.org/call-for-poster-abstracts/", gecontroleerd: "2026-12-17" },
-      { soort: "annuleren", datum: "2027-02-25", bron: "https://painconnect.org/registration/", gecontroleerd: "2026-12-17" }
+      { soort: "early-bird", datum: "2027-01-04", bron: "https://painconnect.org/registration/", gecontroleerd: "2026-12-21" },
+      { soort: "abstracts", datum: "2027-01-04", bron: "https://painconnect.org/call-for-poster-abstracts/", gecontroleerd: "2026-12-21" },
+      { soort: "annuleren", datum: "2027-02-25", bron: "https://painconnect.org/registration/", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-09-25"
   },
@@ -118,15 +118,15 @@ const AANVULLINGEN = {
     puntenIndicatie: "2025: 24 ECMEC (EACCME)",
     puntenBron: "https://europeanpainfederation.eu/news/efic2025-has-received-24-eaccme-credits/",
     deadlines: [
-      { soort: "annuleren", datum: "2027-01-10", bron: "https://europeanpainfederation.eu/efic2027/registration/", gecontroleerd: "2026-12-17" },
-      { soort: "abstracts", datum: "2027-01-20", bron: "https://europeanpainfederation.eu/efic2027/efic2027-abstract-submission/", gecontroleerd: "2026-12-17" },
-      { soort: "registratie", datum: "2027-03-22", bron: "https://europeanpainfederation.eu/efic2027/registration/", gecontroleerd: "2026-12-17" }
+      { soort: "annuleren", datum: "2027-01-10", bron: "https://europeanpainfederation.eu/efic2027/registration/", gecontroleerd: "2026-12-21" },
+      { soort: "abstracts", datum: "2027-01-20", bron: "https://europeanpainfederation.eu/efic2027/efic2027-abstract-submission/", gecontroleerd: "2026-12-21" },
+      { soort: "registratie", datum: "2027-03-22", bron: "https://europeanpainfederation.eu/efic2027/registration/", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-09-25"
   },
   "spa-aap-2027": {
     deadlines: [
-      { soort: "early-bird", datum: "2027-01-15", bron: "https://www2.pedsanesthesia.org/meetings/2027winter/guide/reg/index.iphtml", gecontroleerd: "2026-12-17" }
+      { soort: "early-bird", datum: "2027-01-15", bron: "https://www2.pedsanesthesia.org/meetings/2027winter/guide/reg/index.iphtml", gecontroleerd: "2026-12-21" }
     ]
   },
   "nva-anesthesiologendagen-2027": {
@@ -149,9 +149,6 @@ const AANVULLINGEN = {
     kostenBron: "https://esraeurope.org/meeting/20th-esra-winter-week-conference/",
     puntenIndicatie: "2026: 20 ECMEC (EACCME)",
     puntenBron: "https://esraeurope.org/meeting/20th-esra-winter-week-conference/",
-    deadlines: [
-      { soort: "annuleren", datum: "2026-12-19", bron: "https://esraeurope.org/meeting/21st-esra-winter-week-conference/", gecontroleerd: "2026-12-17" }
-    ],
     gecontroleerd: "2026-09-25"
   },
   "esra-pain-cadaver-workshop-2027": {
@@ -160,7 +157,7 @@ const AANVULLINGEN = {
     puntenIndicatie: "2026: 9 ECMEC (EACCME)",
     puntenBron: "https://esraeurope.org/meeting/15th-esra-pain-cadaver-workshop/",
     deadlines: [
-      { soort: "annuleren", datum: "2027-01-26", bron: "https://esraeurope.org/meeting/16th-esra-pain-cadaver-workshop/", gecontroleerd: "2026-12-17" }
+      { soort: "annuleren", datum: "2027-01-26", bron: "https://esraeurope.org/meeting/16th-esra-pain-cadaver-workshop/", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-09-25"
   },
@@ -170,7 +167,7 @@ const AANVULLINGEN = {
     puntenIndicatie: "2026: 15,5 ECMEC (EACCME)",
     puntenBron: "https://esraeurope.org/meeting/39th-esra-ra-cadaver-workshop/",
     deadlines: [
-      { soort: "annuleren", datum: "2027-01-26", bron: "https://esraeurope.org/meeting/40th-esra-ra-cadaver-workshop/", gecontroleerd: "2026-12-17" }
+      { soort: "annuleren", datum: "2027-01-26", bron: "https://esraeurope.org/meeting/40th-esra-ra-cadaver-workshop/", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-09-25"
   },
@@ -179,6 +176,9 @@ const AANVULLINGEN = {
     kostenBron: "https://esraeurope.org/meeting/8th-esra-residents-trainees-workshop/",
     puntenIndicatie: "2026: 14 ECMEC (EACCME)",
     puntenBron: "https://esraeurope.org/meeting/8th-esra-residents-trainees-workshop/",
+    deadlines: [
+      { soort: "annuleren", datum: "2027-03-07", bron: "https://esraeurope.org/meeting/9th-esra-residents-trainees-workshop/", gecontroleerd: "2026-12-21" }
+    ],
     gecontroleerd: "2026-09-25"
   },
   "asra-regional-2027": {
@@ -187,8 +187,8 @@ const AANVULLINGEN = {
     puntenIndicatie: "2026: max. 21,75 AMA PRA Category 1",
     puntenBron: "https://asra.com/events-education/past-events/past-ra-acute-pain-medicine-meetings/51st-annual-regional-anesthesiology-and-acute-pain-medicine-meeting/cme-cpd",
     deadlines: [
-      { soort: "abstracts", datum: "2027-02-03", bron: "https://asra.com/about-asra/deadlines", gecontroleerd: "2026-12-17" },
-      { soort: "early-bird", datum: "2027-03-18", bron: "https://asra.com/about-asra/deadlines", gecontroleerd: "2026-12-17" }
+      { soort: "abstracts", datum: "2027-02-03", bron: "https://asra.com/about-asra/deadlines", gecontroleerd: "2026-12-21" },
+      { soort: "early-bird", datum: "2027-03-18", bron: "https://asra.com/about-asra/deadlines", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-09-25"
   },
@@ -204,19 +204,24 @@ const AANVULLINGEN = {
   },
   "nysora-milan-2027": {
     deadlines: [
-      { soort: "early-bird", datum: "2027-03-16", bron: "https://nysora.com/event/conferences/regional-anesthesia-updates-and-techniques-demonstration/", gecontroleerd: "2026-12-17" }
+      { soort: "early-bird", datum: "2027-03-16", bron: "https://nysora.com/event/conferences/regional-anesthesia-updates-and-techniques-demonstration/", gecontroleerd: "2026-12-21" }
+    ]
+  },
+  "nysora-leuven-2027-jun": {
+    deadlines: [
+      { soort: "early-bird", datum: "2027-05-11", bron: "https://nysora.com/event/conferences/regional-anesthesia-summit-2027/", gecontroleerd: "2026-12-21" }
     ]
   },
   "euroanaesthesia-2027": {
     deadlines: [
-      { soort: "early-bird", datum: "2027-02-17", bron: "https://euroanaesthesia.org/2027/registration/", gecontroleerd: "2026-12-17" },
-      { soort: "registratie", datum: "2027-05-26", bron: "https://euroanaesthesia.org/2027/registration/", gecontroleerd: "2026-12-17" }
+      { soort: "early-bird", datum: "2027-02-17", bron: "https://euroanaesthesia.org/2027/registration/", gecontroleerd: "2026-12-21" },
+      { soort: "registratie", datum: "2027-05-26", bron: "https://euroanaesthesia.org/2027/registration/", gecontroleerd: "2026-12-21" }
     ]
   },
   "wca-2028": {
     deadlines: [
-      { soort: "abstracts", datum: "2027-03-23", bron: "https://wcacongress.org/abstracts/", gecontroleerd: "2026-12-17" },
-      { soort: "abstracts", datum: "2027-10-20", bron: "https://wcacongress.org/abstracts/", gecontroleerd: "2026-12-17" }
+      { soort: "abstracts", datum: "2027-03-23", bron: "https://wcacongress.org/abstracts/", gecontroleerd: "2026-12-21" },
+      { soort: "abstracts", datum: "2027-10-20", bron: "https://wcacongress.org/abstracts/", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-09-28"
   },
@@ -224,17 +229,17 @@ const AANVULLINGEN = {
     punten: "16+ CPD (volgens organisator; accrediterende instantie niet vermeld)",
     puntenBron: "https://surgery.inovineconferences.com/",
     deadlines: [
-      { soort: "abstracts", datum: "2026-12-29", bron: "https://surgery.inovineconferences.com/registration.php", gecontroleerd: "2026-12-17" },
-      { soort: "early-bird", datum: "2027-01-16", bron: "https://surgery.inovineconferences.com/registration.php", gecontroleerd: "2026-12-17" }
+      { soort: "abstracts", datum: "2026-12-29", bron: "https://surgery.inovineconferences.com/registration.php", gecontroleerd: "2026-12-21" },
+      { soort: "early-bird", datum: "2027-01-16", bron: "https://surgery.inovineconferences.com/registration.php", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-09-28"
   },
   "wsac-2027": {
     deadlines: [
-      { soort: "abstracts", datum: "2026-12-29", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-17" },
-      { soort: "early-bird", datum: "2026-12-30", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-17" },
-      { soort: "abstracts", datum: "2027-01-28", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-17" },
-      { soort: "abstracts", datum: "2027-03-01", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-17" }
+      { soort: "abstracts", datum: "2026-12-29", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-21" },
+      { soort: "early-bird", datum: "2026-12-30", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-21" },
+      { soort: "abstracts", datum: "2027-01-28", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-21" },
+      { soort: "abstracts", datum: "2027-03-01", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-21" }
     ],
     gecontroleerd: "2026-11-19"
   }
