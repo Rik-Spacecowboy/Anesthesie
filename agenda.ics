@@ -213,30 +213,10 @@ DTEND;VALUE=DATE:20270123
 SUMMARY:21st ESRA Winter Week Conference
 LOCATION:Längenfeld\, Oostenrijk
 DESCRIPTION:ESRA (European Society of Regional Anaesthesia and Pain Therapy
- )\nKosten: Nog niet gepubliceerd\nLaatste dag annuleren met terugbetaling:
-  2026-12-19\nBron: https://esraeurope.org/meetings/?meeting_type=esra-even
- ts
+ )\nKosten: Nog niet gepubliceerd\nBron: https://esraeurope.org/meetings/?m
+ eeting_type=esra-events
 URL:https://esraeurope.org/meetings/?meeting_type=esra-events
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:esra-winter-week-conference-2027-annuleren@rik-spacecowboy.github.io
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Laatste dag annuleren met terugbetaling: 21st ESRA Winter Week Conf
- erence
-DESCRIPTION:21st ESRA Winter Week Conference (2027-01-17 t/m 2027-01-22\, L
- ängenfeld\, Oostenrijk)\nBron: https://esraeurope.org/meeting/21st-esra-w
- inter-week-conference/
-URL:https://esraeurope.org/meeting/21st-esra-winter-week-conference/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Laatste dag annuleren met terugbetaling: 21st ESRA Winter Week 
- Conference
-TRIGGER:-P7D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-pain-symposium-2027@rik-spacecowboy.github.io
@@ -845,10 +825,31 @@ DTEND;VALUE=DATE:20270508
 SUMMARY:9th ESRA Residents & Trainees Workshop
 LOCATION:Porto\, Portugal
 DESCRIPTION:ESRA (European Society of Regional Anaesthesia and Pain Therapy
- )\nKosten: Nog niet gepubliceerd\nBron: https://esraeurope.org/meetings/?m
- eeting_type=esra-events
+ )\nKosten: Nog niet gepubliceerd\nLaatste dag annuleren met terugbetaling:
+  2027-03-07\nBron: https://esraeurope.org/meetings/?meeting_type=esra-even
+ ts
 URL:https://esraeurope.org/meetings/?meeting_type=esra-events
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esra-residents-trainees-workshop-2027-annuleren@rik-spacecowboy.github.
+ io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Laatste dag annuleren met terugbetaling: 9th ESRA Residents & Train
+ ees Workshop
+DESCRIPTION:9th ESRA Residents & Trainees Workshop (2027-05-06 t/m 2027-05-
+ 07\, Porto\, Portugal)\nBron: https://esraeurope.org/meeting/9th-esra-resi
+ dents-trainees-workshop/
+URL:https://esraeurope.org/meeting/9th-esra-residents-trainees-workshop/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laatste dag annuleren met terugbetaling: 9th ESRA Residents & T
+ rainees Workshop
+TRIGGER:-P7D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asra-regional-2027@rik-spacecowboy.github.io
@@ -1008,10 +1009,27 @@ DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270614
 SUMMARY:NYSORA: Regional Anesthesia Summit 2027
 LOCATION:Leuven\, België
-DESCRIPTION:NYSORA\nKosten: Nog niet gepubliceerd\nBron: https://nysora.com
- /events/conferences
+DESCRIPTION:NYSORA\nKosten: Nog niet gepubliceerd\nLaatste dag early-bird: 
+ 2027-05-11\nBron: https://nysora.com/events/conferences
 URL:https://nysora.com/events/conferences
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nysora-leuven-2027-jun-early-bird@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Laatste dag early-bird: NYSORA: Regional Anesthesia Summit 2027
+DESCRIPTION:NYSORA: Regional Anesthesia Summit 2027 (2027-06-12 t/m 2027-06
+ -13\, Leuven\, België)\nBron: https://nysora.com/event/conferences/region
+ al-anesthesia-summit-2027/
+URL:https://nysora.com/event/conferences/regional-anesthesia-summit-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laatste dag early-bird: NYSORA: Regional Anesthesia Summit 2027
+TRIGGER:-P7D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-anesthesia-updates-oceanside-2027@rik-spacecowboy.github.io
