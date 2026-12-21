@@ -917,22 +917,43 @@ def scrape_nysora():
     except requests.RequestException as e:
         warn("NYSORA", f"kon {url} niet ophalen: {e}")
         return []
+    # Opmaak per evenement (sinds dec 2026): maand ("Jan"), dagen ("13–16" of "27"), jaar,
+    # dan een of meer soortregels ("Conference", "Masterclass", "Livestream"), de titel en
+    # "Stad, Land".
+    soorten = {"conference", "masterclass", "livestream", "workshop", "bootcamp", "boot camp", "webinar"}
     entries = []
-    for i, regel in enumerate(lines):
-        m = re.fullmatch(
-            r"([^|]+), ([^,|]+) \| ([A-Za-z]{3}) (\d{1,2})(?: - ([A-Za-z]{3}) (\d{1,2}))?, (20\d{2})", regel
-        )
-        if not m or i == 0:
+    gebruikte_ids = set()
+    for i in range(len(lines) - 5):
+        if not re.fullmatch(r"[A-Z][a-z]{2}", lines[i]):
             continue
-        stad, land, m1, d1, m2, d2, jaar = m.groups()
+        dagen = re.fullmatch(r"(\d{1,2})(?:\s*[–-]\s*(?:([A-Za-z]{3})\s+)?(\d{1,2}))?", lines[i + 1])
+        if not dagen or not re.fullmatch(r"20\d{2}", lines[i + 2]):
+            continue
+        j = i + 3
+        while j < len(lines) and lines[j].lower() in soorten:
+            j += 1
+        if j + 1 >= len(lines):
+            continue
+        titel, plaats = lines[j], lines[j + 1]
+        m = re.fullmatch(r"(.+), ([^,]+)", plaats)
+        if not m:
+            continue
+        stad, land = m.groups()
         if land.strip().lower() not in SCOPE_LANDEN:
             continue
-        titel = lines[i - 1]
+        jaar, m1 = lines[i + 2], lines[i]
+        d1, m2, d2 = dagen.groups()
         start = maak_datum(jaar, m1, d1)
         eind = maak_datum(jaar, m2 or m1, d2 or d1)
+        if not start or not eind:
+            continue
         slug = re.sub(r"[^a-z0-9]+", "-", stad.lower()).strip("-")
+        eid = f"nysora-{slug}-{jaar}"
+        if eid in gebruikte_ids:  # tweede evenement in dezelfde stad en hetzelfde jaar
+            eid = f"{eid}-{m1.lower()}"
+        gebruikte_ids.add(eid)
         entries.append(maak_entry(
-            f"nysora-{slug}-{jaar}", f"NYSORA: {titel}", "NYSORA", vertaal_land(land),
+            eid, f"NYSORA: {titel}", "NYSORA", vertaal_land(land),
             stad.strip(), start, eind, ["regionale anesthesie", "pijngeneeskunde"], url,
         ))
     if not entries:

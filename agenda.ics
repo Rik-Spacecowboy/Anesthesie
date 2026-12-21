@@ -165,6 +165,18 @@ URL:https://www.nyssa-pga.org/events/80th-postgraduate-assembly-in-anesthes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nysora-kitzb-hel-2027@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270117
+SUMMARY:NYSORA: Update on Regional Anesthesia and Pain Management
+LOCATION:Kitzbühel\, Oostenrijk
+DESCRIPTION:NYSORA\nKosten: €1.075 (early bird\, inschrijven vóór 13 de
+ c 2026) · daarna €1.175\nBron: https://nysora.com/events/conferences
+URL:https://nysora.com/events/conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:association-of-anaesthetists-winter-scientific-meeting-2027@rik-spaceco
  wboy.github.io
 DTSTAMP:20260101T000000Z
@@ -303,6 +315,37 @@ URL:https://nwas2.northwestseminars.com/conference/list
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nysora-val-d-isere-2027@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270212
+SUMMARY:NYSORA: Anesthesia Review Conference
+LOCATION:Val d'Isère\, Frankrijk
+DESCRIPTION:NYSORA\nKosten: €1.075 (early bird\, inschrijven vóór 8 jan
+  2027) · daarna €1.175\nLaatste dag early-bird: 2027-01-07\nBron: https
+ ://nysora.com/events/conferences
+URL:https://nysora.com/events/conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nysora-val-d-isere-2027-early-bird@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Laatste dag early-bird: NYSORA: Anesthesia Review Conference
+DESCRIPTION:NYSORA: Anesthesia Review Conference (2027-02-08 t/m 2027-02-11
+ \, Val d'Isère\, Frankrijk)\nBron: https://nysora.com/event/conferences/a
+ nesthesia-review-conference-valdisere-2027/
+URL:https://nysora.com/event/conferences/anesthesia-review-conference-valdi
+ sere-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laatste dag early-bird: NYSORA: Anesthesia Review Conference
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:nwas-anesthesia-update-orlando-2027@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270216
@@ -397,6 +440,19 @@ DESCRIPTION:Laatste dag annuleren met terugbetaling: 40th ESRA RA Cadaver W
  orkshop
 TRIGGER:-P7D
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nysora-leuven-2027@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NYSORA: Masterclass: Ultrasound-Guided Joint Interventions & Denerv
+ ation
+LOCATION:Leuven\, België
+DESCRIPTION:NYSORA\nKosten: €695 (early bird)\nBron: https://nysora.com/e
+ vents/conferences
+URL:https://nysora.com/events/conferences
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spa-aap-2027@rik-spacecowboy.github.io
@@ -680,6 +736,39 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nysora-milan-2027@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NYSORA: Regional Anesthesia Updates and Techniques Demonstration
+LOCATION:Milaan\, Italië
+DESCRIPTION:NYSORA\nKosten: Nog niet gepubliceerd\nLaatste dag early-bird: 
+ 2027-03-16\nBron: https://nysora.com/events/conferences
+URL:https://nysora.com/events/conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nysora-milan-2027-early-bird@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Laatste dag early-bird: NYSORA: Regional Anesthesia Updates and Tec
+ hniques Demonstration
+DESCRIPTION:NYSORA: Regional Anesthesia Updates and Techniques Demonstratio
+ n (2027-04-17 t/m 2027-04-17\, Milaan\, Italië)\nBron: https://nysora.com
+ /event/conferences/regional-anesthesia-updates-and-techniques-demonstratio
+ n/
+URL:https://nysora.com/event/conferences/regional-anesthesia-updates-and-te
+ chniques-demonstration/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laatste dag early-bird: NYSORA: Regional Anesthesia Updates and
+  Techniques Demonstration
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:efic-2027@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270421
@@ -911,6 +1000,18 @@ ACTION:DISPLAY
 DESCRIPTION:Laatste dag inschrijven: Euroanaesthesia 2027
 TRIGGER:-P7D
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nysora-leuven-2027-jun@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:NYSORA: Regional Anesthesia Summit 2027
+LOCATION:Leuven\, België
+DESCRIPTION:NYSORA\nKosten: Nog niet gepubliceerd\nBron: https://nysora.com
+ /events/conferences
+URL:https://nysora.com/events/conferences
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-anesthesia-updates-oceanside-2027@rik-spacecowboy.github.io
