@@ -672,18 +672,6 @@ const CONGRESSEN = [
     bron: "https://www.soap.org/future-meetings"
   },
   {
-    id: "wca-2028",
-    naam: "20th World Congress of Anaesthesiologists (WCA 2028)",
-    organisatie: "WFSA (World Federation of Societies of Anaesthesiologists)",
-    land: "Canada",
-    stad: "Vancouver",
-    datumStart: "2028-05-07",
-    datumEind: "2028-05-10",
-    onderwerp: ["algemene anesthesiologie"],
-    kosten: "Nog niet gepubliceerd",
-    bron: "https://wfsahq.org/our-work/world-congress/"
-  },
-  {
     id: "nva-anesthesiologendagen-2028",
     naam: "Anesthesiologendagen 2028",
     organisatie: "NVA (Nederlandse Vereniging voor Anesthesiologie)",
