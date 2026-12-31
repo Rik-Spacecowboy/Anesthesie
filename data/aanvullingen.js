@@ -174,9 +174,14 @@ const AANVULLINGEN = {
     puntenIndicatie: "2026: 14 ECMEC (EACCME)",
     puntenBron: "https://esraeurope.org/meeting/8th-esra-residents-trainees-workshop/",
     deadlines: [
-      { soort: "annuleren", datum: "2027-03-07", bron: "https://esraeurope.org/meeting/9th-esra-residents-trainees-workshop/", gecontroleerd: "2026-12-28" }
+      { soort: "annuleren", datum: "2027-04-04", bron: "https://esraeurope.org/meeting/9th-esra-residents-trainees-workshop/", gecontroleerd: "2026-12-31" }
     ],
     gecontroleerd: "2026-09-25"
+  },
+  "esra-eastern-european-cadaver-workshop-2027": {
+    deadlines: [
+      { soort: "annuleren", datum: "2027-04-12", bron: "https://esraeurope.org/meeting/24th-esra-eastern-european-cadaver-workshop/", gecontroleerd: "2026-12-31" }
+    ]
   },
   "asra-regional-2027": {
     kostenIndicatie: "2026: lid $940–$1.175, niet-lid $1.440–$1.745 (fysiek); livestream $150–$475",
@@ -226,15 +231,15 @@ const AANVULLINGEN = {
     punten: "16+ CPD (volgens organisator; accrediterende instantie niet vermeld)",
     puntenBron: "https://surgery.inovineconferences.com/",
     deadlines: [
-      { soort: "abstracts", datum: "2026-12-30", bron: "https://surgery.inovineconferences.com/submit-abstract.php", gecontroleerd: "2026-12-28" },
-      { soort: "early-bird", datum: "2027-01-30", bron: "https://surgery.inovineconferences.com/registration.php", gecontroleerd: "2026-12-28" }
+      { soort: "abstracts", datum: "2027-01-08", bron: "https://surgery.inovineconferences.com/submit-abstract.php", gecontroleerd: "2026-12-31" },
+      { soort: "early-bird", datum: "2027-01-09", bron: "https://surgery.inovineconferences.com/registration.php", gecontroleerd: "2026-12-31" }
     ],
     gecontroleerd: "2026-09-28"
   },
   "wsac-2027": {
     deadlines: [
-      { soort: "abstracts", datum: "2026-12-29", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-28" },
-      { soort: "early-bird", datum: "2026-12-29", bron: "https://surgeryanesthesiacongress.com/register", gecontroleerd: "2026-12-28" },
+      { soort: "abstracts", datum: "2027-01-14", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-31" },
+      { soort: "early-bird", datum: "2027-01-14", bron: "https://surgeryanesthesiacongress.com/register", gecontroleerd: "2026-12-31" },
       { soort: "abstracts", datum: "2027-01-28", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-28" },
       { soort: "abstracts", datum: "2027-03-01", bron: "https://surgeryanesthesiacongress.com/important-dates-deadlines", gecontroleerd: "2026-12-28" }
     ],

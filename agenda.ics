@@ -458,7 +458,7 @@ DESCRIPTION:Iris Scientific Group\nLet op: Commercieel georganiseerd congre
  bied] Congress"-events)\, geen erkende beroepsvereniging. Op uitdrukkelijk
   verzoek toegevoegd\; handmatig bijgehouden.\nKosten: Vanaf $399 (virtueel
  )\; vanaf $699 fysiek\; meerdere tarieven\, zie bron\nLaatste dag abstract
- s indienen: 2026-12-29\nLaatste dag early-bird: 2026-12-29\nLaatste dag ab
+ s indienen: 2027-01-14\nLaatste dag early-bird: 2027-01-14\nLaatste dag ab
  stracts indienen: 2027-01-28\nLaatste dag abstracts indienen: 2027-03-01\n
  Bron: https://surgeryanesthesiacongress.com/
 URL:https://surgeryanesthesiacongress.com/
@@ -467,8 +467,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wsac-2027-abstracts@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
 SUMMARY:Laatste dag abstracts indienen: World Surgery and Anesthesia Congre
  ss (WSAC 2027)
 DESCRIPTION:World Surgery and Anesthesia Congress (WSAC 2027) (2027-03-11 t
@@ -486,8 +486,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wsac-2027-early-bird@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
 SUMMARY:Laatste dag early-bird: World Surgery and Anesthesia Congress (WSAC
   2027)
 DESCRIPTION:World Surgery and Anesthesia Congress (WSAC 2027) (2027-03-11 t
@@ -653,16 +653,16 @@ DESCRIPTION:Inovine Conferences\nLet op: Commercieel georganiseerd congres
  (Inovine Conferences)\, geen erkende beroepsvereniging. Op uitdrukkelijk v
  erzoek toegevoegd\; handmatig bijgehouden.\nKosten: Nog niet gepubliceerd\
  nNascholing: 16+ CPD (volgens organisator\; accrediterende instantie niet 
- vermeld)\nLaatste dag abstracts indienen: 2026-12-30\nLaatste dag early-bi
- rd: 2027-01-30\nBron: https://surgery.inovineconferences.com/
+ vermeld)\nLaatste dag abstracts indienen: 2027-01-08\nLaatste dag early-bi
+ rd: 2027-01-09\nBron: https://surgery.inovineconferences.com/
 URL:https://surgery.inovineconferences.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icsa-2027-abstracts@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 SUMMARY:Laatste dag abstracts indienen: 2nd International Conference on Sur
  gery and Anesthesia
 DESCRIPTION:2nd International Conference on Surgery and Anesthesia (2027-04
@@ -680,8 +680,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:icsa-2027-early-bird@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
 SUMMARY:Laatste dag early-bird: 2nd International Conference on Surgery and
   Anesthesia
 DESCRIPTION:2nd International Conference on Surgery and Anesthesia (2027-04
@@ -807,7 +807,7 @@ SUMMARY:9th ESRA Residents & Trainees Workshop
 LOCATION:Porto\, Portugal
 DESCRIPTION:ESRA (European Society of Regional Anaesthesia and Pain Therapy
  )\nKosten: Nog niet gepubliceerd\nLaatste dag annuleren met terugbetaling:
-  2027-03-07\nBron: https://esraeurope.org/meetings/?meeting_type=esra-even
+  2027-04-04\nBron: https://esraeurope.org/meetings/?meeting_type=esra-even
  ts
 URL:https://esraeurope.org/meetings/?meeting_type=esra-events
 TRANSP:TRANSPARENT
@@ -816,8 +816,8 @@ BEGIN:VEVENT
 UID:esra-residents-trainees-workshop-2027-annuleren@rik-spacecowboy.github.
  io
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
 SUMMARY:Laatste dag annuleren met terugbetaling: 9th ESRA Residents & Train
  ees Workshop
 DESCRIPTION:9th ESRA Residents & Trainees Workshop (2027-05-06 t/m 2027-05-
@@ -892,10 +892,32 @@ DTEND;VALUE=DATE:20270517
 SUMMARY:24th ESRA Eastern European Cadaver Workshop
 LOCATION:Praag\, Tsjechië
 DESCRIPTION:ESRA (European Society of Regional Anaesthesia and Pain Therapy
- )\nKosten: Nog niet gepubliceerd\nBron: https://esraeurope.org/meetings/?m
- eeting_type=esra-events
+ )\nKosten: Nog niet gepubliceerd\nLaatste dag annuleren met terugbetaling:
+  2027-04-12\nBron: https://esraeurope.org/meetings/?meeting_type=esra-even
+ ts
 URL:https://esraeurope.org/meetings/?meeting_type=esra-events
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:esra-eastern-european-cadaver-workshop-2027-annuleren@rik-spacecowboy.g
+ ithub.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Laatste dag annuleren met terugbetaling: 24th ESRA Eastern European
+  Cadaver Workshop
+DESCRIPTION:24th ESRA Eastern European Cadaver Workshop (2027-05-14 t/m 202
+ 7-05-16\, Praag\, Tsjechië)\nBron: https://esraeurope.org/meeting/24th-es
+ ra-eastern-european-cadaver-workshop/
+URL:https://esraeurope.org/meeting/24th-esra-eastern-european-cadaver-works
+ hop/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laatste dag annuleren met terugbetaling: 24th ESRA Eastern Euro
+ pean Cadaver Workshop
+TRIGGER:-P7D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soap-2027@rik-spacecowboy.github.io
