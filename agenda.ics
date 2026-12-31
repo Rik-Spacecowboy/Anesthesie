@@ -1170,6 +1170,58 @@ URL:https://www.soap.org/future-meetings
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wca-2028@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280507
+DTEND;VALUE=DATE:20280511
+SUMMARY:20th World Congress of Anaesthesiologists (WCA 2028)
+LOCATION:Vancouver\, Canada
+DESCRIPTION:WFSA (World Federation of Societies of Anaesthesiologists)\nKos
+ ten: Nog niet gepubliceerd\nLaatste dag abstracts indienen: 2027-03-23\nLa
+ atste dag abstracts indienen: 2027-10-20\nBron: https://wfsahq.org/our-wor
+ k/world-congress/
+URL:https://wfsahq.org/our-work/world-congress/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wca-2028-abstracts@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Laatste dag abstracts indienen: 20th World Congress of Anaesthesiol
+ ogists (WCA 2028)
+DESCRIPTION:20th World Congress of Anaesthesiologists (WCA 2028) (2028-05-0
+ 7 t/m 2028-05-10\, Vancouver\, Canada)\nBron: https://wcacongress.org/abst
+ racts/
+URL:https://wcacongress.org/abstracts/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laatste dag abstracts indienen: 20th World Congress of Anaesthe
+ siologists (WCA 2028)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wca-2028-abstracts@rik-spacecowboy.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Laatste dag abstracts indienen: 20th World Congress of Anaesthesiol
+ ogists (WCA 2028)
+DESCRIPTION:20th World Congress of Anaesthesiologists (WCA 2028) (2028-05-0
+ 7 t/m 2028-05-10\, Vancouver\, Canada)\nBron: https://wcacongress.org/abst
+ racts/
+URL:https://wcacongress.org/abstracts/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laatste dag abstracts indienen: 20th World Congress of Anaesthe
+ siologists (WCA 2028)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:nva-anesthesiologendagen-2028@rik-spacecowboy.github.io
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20280518
